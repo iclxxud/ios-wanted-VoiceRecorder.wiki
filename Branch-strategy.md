@@ -3,4 +3,4 @@
 
 - 기능을 Main으로 Merge하여, Upstream의 oyat0627로 PullRequest하여 제출한다.
 
-![image](https://user-images.githubusercontent.com/68788135/175874464-e4850c5b-b600-44ce-bdd6-b5fa817fe70f.png)
+![image](https://user-images.githubusercontent.com/68788135/175895410-e2e156c6-9118-4988-bae5-cbcea37ef0b8.png)
