@@ -37,5 +37,6 @@
    2. FileManger 기능 적용하고,
    3. Coordinator 적용하고,
    4. AVFoundation 기능 적용
-   5. 선택) MVVM 적용.
+   5. waveView 구현
+   6. 선택) MVVM 적용.
  
