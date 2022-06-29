@@ -25,16 +25,17 @@
     - 하지만, 결국에 내부값을 다 얻어올 수 있었고, forward, backward 이동까지 마쳤다.
   - 남은 기능 : 
     - playView의 재생중인 녹음이 현재 어디에 재생중인지 나타내는 기능이 남았음.
-    - 얻어진 data를 waveView로 그려야 함.
+    
 
 - 진행 할 일 : 
   - 구현한 내용 중 이해를 못한 부분에 대한 이해.
+  - 얻어진 data를 waveView로 그려야 함.
   - 구현한 내용을 가독성, 재사용성을 고려하여 class화 시키기. ( 추후 진행 예정 )
 
 - 구현 계획 :
    1. Firebase 구현 study
    2. FileManger 기능 적용하고,
    3. Coordinator 적용하고,
-   4. AVFoundation기능 적용
+   4. AVFoundation 기능 적용
    5. 선택) MVVM 적용.
  
