@@ -38,5 +38,7 @@
    3. Coordinator 적용하고,
    4. AVFoundation 기능 적용
    5. waveView 구현
-   6. 선택) MVVM 적용.
+   6. 1차 리드미 작성
+   7. 선택) MVVM 적용.
+   8. 7 성공 시 readme 재 작성.
  
