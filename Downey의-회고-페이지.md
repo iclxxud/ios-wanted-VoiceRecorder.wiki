@@ -33,8 +33,8 @@
 
 - 구현 계획 :
    1. Firebase 구현 study
-   2. Coordinator 적용하고,
-   3. FileManger 기능 적용하고,
+   2. FileManger 기능 적용하고,
+   3. Coordinator 적용하고,
    4. AVFoundation기능 적용
    5. 선택) MVVM 적용.
  
