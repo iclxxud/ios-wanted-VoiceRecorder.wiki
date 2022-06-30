@@ -4,7 +4,7 @@
 
 - 구현 계획 :
    1. Firebase 구현 study
-   2. FileManger 기능 적용하고, firebase 기능 적용
+   2. FileManger 기능 적용하고, firebase 기능 적용 -> localDownload 시, localFileSystem URL을 제공해야함.
    3. Coordinator 적용하고,
    4. AVFoundation 기능 적용
    5. waveView 구현
