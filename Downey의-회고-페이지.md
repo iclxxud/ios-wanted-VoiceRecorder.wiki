@@ -50,3 +50,12 @@
 
 - 진행 한 일 :
   - Firebase study 진행 중
+  - AVAudioEngine 기능 리팩토링 및 잔여 Study
+  - 오디오 파일을 통해 wave를 그릴 data추출 기능 구현
+  - seek 기능 구현 (음악 파일 시간 이동)
+  - AVAudioRecoder를 이용하여 녹음 기능 구현
+  - AVAudioEngine을 통한 Play 기능, Pitch 조절 기능 구현
+
+- 진행 할 일 
+  - AVAudioEngine의 기능을 wrapping 할 객체 구현
+  - wrapping한 객체의 설계
