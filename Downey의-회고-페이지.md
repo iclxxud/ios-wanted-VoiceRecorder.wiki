@@ -2,6 +2,20 @@
 - MVC에 Coordinator 패턴을 적용 -> Massive VC를 덜어내기 위해서
 - MVC에서 MVVM으로 변경 -> VC에 UI의 코드만 남기고, logic을 분리해내기 위해서.
 
+- 구현 계획 :
+   1. Firebase 구현 study
+   2. FileManger 기능 적용하고,
+   3. Coordinator 적용하고,
+   4. AVFoundation 기능 적용
+   5. waveView 구현
+   6. 1차 리드미 작성
+   7. 선택) MVVM 적용.
+   8. 7 성공 시 readme 재 작성.
+
+- 할 일 :
+  - 앱 Flow 설계
+  - UML
+ 
 # 2022 06 28
 
 - 진행 한 일 : 
@@ -32,13 +46,7 @@
   - 얻어진 data를 waveView로 그려야 함.
   - 구현한 내용을 가독성, 재사용성을 고려하여 class화 시키기. ( 추후 진행 예정 )
 
-- 구현 계획 :
-   1. Firebase 구현 study
-   2. FileManger 기능 적용하고,
-   3. Coordinator 적용하고,
-   4. AVFoundation 기능 적용
-   5. waveView 구현
-   6. 1차 리드미 작성
-   7. 선택) MVVM 적용.
-   8. 7 성공 시 readme 재 작성.
- 
+# 2022 06 30
+
+- 진행 한 일 :
+  - Firebase study 진행 중
