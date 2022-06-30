@@ -4,7 +4,7 @@
 
 - 구현 계획 :
    1. Firebase 구현 study
-   2. FileManger 기능 적용하고,
+   2. FileManger 기능 적용하고, firebase 기능 적용
    3. Coordinator 적용하고,
    4. AVFoundation 기능 적용
    5. waveView 구현
