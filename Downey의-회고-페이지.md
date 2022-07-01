@@ -59,3 +59,14 @@
 - 진행 할 일 
   - AVAudioEngine의 기능을 wrapping 할 객체 구현
   - wrapping한 객체의 설계
+
+# 2022 07 01
+
+- 진행 한 일 :
+  - AVAudioEngine 기능 취합.
+  - But, 취합에 애로사항 존재. 이를 어떻게든 해결해야 한다.
+
+- 진행 할 일 
+  - AVAudioEngine의 기능을 wrapping 할 객체 구현
+  - wrapping한 객체의 설계
+  - 로직을 담고 있는 객체들의 작동 인터페이스와 모아서 사용하는 중간 객체 설계
