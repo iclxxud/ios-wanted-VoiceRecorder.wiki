@@ -7,7 +7,7 @@
    2. FileManger 기능 적용하고, firebase 기능 적용 -> localDownload 시, localFileSystem URL을 제공해야함.
    3. Coordinator 적용하고,
    4. AVFoundation 기능 적용
-   5. waveView 구현
+   5. waveView 구현, recordView: JMIN, listView: oyat, playView: Downey
    6. 1차 리드미 작성
    7. 선택) MVVM 적용.
    8. 7 성공 시 readme 재 작성.
