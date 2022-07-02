@@ -75,6 +75,9 @@
 
 - 진행 한 일
   - AudioManager class refactoring
+    - 가독성을 고려
+    - property가 많으므로, 줄이려고 시도를 했다. -> 순수함수로 만들고자 함
+    - method와 variable의 명명을 고민했다.
 
 - 생각 해 볼 것
-  - 중간 객체가 필요할까?
+  - 로직 객체를 사용하는 중간 객체가 필요할까?
