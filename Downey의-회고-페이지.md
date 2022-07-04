@@ -87,12 +87,14 @@
 - 진행 한 일
   - PlayView의 VolumeSlider, play, stop, skip 5sec forward, backward, pitch 변경 기능 적용.
   - 로직 객체의 생성을 SceneDelegate에서 하며, AppCoordinator에 이를 전달하고, 각 VC에 전달하는 DI 방식 적용.
+     - 이를 통해 객체를 SceneDelegate에서 관리 중이므로, 쉬운 유지보수를 꾀할 수 있음.
   - AudioManager의 현재 frame을 계산하는 method refactoring
   - AudioManager skip 기능 실행 시, schedule된 파일의 handler의 작동 유무를 판단하는 flag 적용
+    - 이런 방식을 좋아하진 않지만, 좋은 방법이 생각나지 않음.
   - Observer Pattern 적용
 
 - 진행 중인 일
-  - grayTransparentView의 dynamic layout 적용 중. -> 현재 재생중인 frame을 표기하는 기능임.
+  - grayTransparentView의 dynamic layout 적용 중. -> 현재 재생중인 frame을 표기하는 기능임. method injection을 통해 구현함.
 
 - 팀 리딩 관련
   - 업무 분장 실패에 따른 일정 Delay가 발생.ㅎㅎ,,,
