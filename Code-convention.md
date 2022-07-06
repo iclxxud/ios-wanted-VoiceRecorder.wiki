@@ -20,3 +20,11 @@ func testExample(input: String, with: Int) -> Void {
 }
 
 ```
+
+- Mark Convention
+
+```swift
+
+    // MARK: - Properties //위와 아랫 줄을 비운다.
+    
+```
