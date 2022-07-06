@@ -121,3 +121,21 @@ Try
 - 팀원들과 함께 컨벤션, 변수명 등등 리팩토링
 - PlayView WaveFormView 파형뷰 구현
 - ListView 녹음이 추가되면 테이블뷰 업데이트 구현
+
+---
+### 07월 06일 수요일
+
+Keep
+
+- PlayView WaveFormView 파형뷰 구현
+- ListView 녹음이 추가되면 테이블뷰 업데이트 구현
+- 팀원들과 함께 컨벤션, 변수명 등등 리팩토링
+
+Problem
+
+- 구현 로직에 대한 이해 부족, 개념 숙지 미흡
+- 생각없는 코드
+
+Try
+
+- Read.me 작성
