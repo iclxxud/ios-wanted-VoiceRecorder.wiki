@@ -23,6 +23,15 @@
   - 입력파형데이터를 가지고 파형뷰를 만들어야 한다
   - 레코딩한 파일을 저장 및 불러오기를 하기 위해 FileManager 를 공부해야 한다
 
+## 20220702
+- 진행한 일
+  - sampleRate가 맞지 않아 생기는 오류를 해결했다
+    - inputNode의 outputFormat으로 모든 format을 지정해주니까 노드들의 sampleRate 가 녹음기기의 sampleRate랑 맞아진다
+  - AudioEngine의 play 기능을 구현했다
+  - AudioEngine의 Refactoring을 진행했다
+    - 사실상 내가 직접 한건 없고 Downy가 진행하는걸 보기만 했다
+    - 지금까지는 코드를 한번 짜면 땡이였다 하지만 함수의 기능분리가 되면서 가독성 및 함수가 수행하는 기능이 명확해지는걸 보면서 리펙토링의 필요성을 깨달았다
+
 ## 20220704
 - 진행한 일
   - RecordView의 뷰프로퍼티랑 audioEngine의 레코드 기능을 연결했다
