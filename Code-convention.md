@@ -17,7 +17,6 @@ func testExample(input: String, with: Int) -> Void {
     //some code start in this line
     //ing....
     //some code end in this line
-
 }
 
 ```
