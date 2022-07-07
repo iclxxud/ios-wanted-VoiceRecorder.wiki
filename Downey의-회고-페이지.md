@@ -111,3 +111,29 @@
   - ReadMe 작성
   - 컨벤션 결정하고, 리팩토링
   - 가독성 측면에서 리팩토링.
+
+# 2022 07 07
+
+- 진행 한 일
+  - AudioManager의 객체 책임 분리
+  - AudioManager에 Player와 Recorder의 공통 method를 구현해 놓고,
+  - AudioPlayable protocol을 구현 DefaultAudioPlayer에 채택하여, 유연성을 확보하며 구현
+  - DefaultAudioRecoder 또한 AudioRecordable 프로토콜을 채택하여 구현.
+
+- 소감 : 객체를 책임에 따라 분리하는 것은 처음은 아니나, DI를 구현하여 놓고, 객체를 분리한 적은 처음이다. DI를 구현하는 것은 유지보수의 용이성과 의존성 역전을 위함 이라고 인지하고 있는데, 이번에 객체를 분리하며 느낀것은, 각 View마다 instance가 존재하지 않기 때문에, instance의 init하는 위치에서 적절히 수정하면, 누락된 View 없이 수정할 수 있다는 것을 느꼈다. 이번 refactoring에서는 protocol 채택과 매개변수의 변형이 동시에 진행되었다. 이로인해 객체 전달 과정또한 수정이 가해졌지만, 기존에 protocol을 통해 객체를 전달했다면, 이와같은 과정은 축약되었을 것으로 예상한다. 또는, DI Container 방식을 채용하여, 로직 객체의 전달을 
+```swift
+
+struct Depedencies { // 이와 같이 구현해놓고 전달하도록 구현하였었더라면
+  let audioManager: AudioManager
+  let pathFinder : PathFinder
+  let firebaseManager: FirebaseStoragemanager
+}
+
+struct Dependencies { // 이와 같이 수정하여 매개변수 수정이 더 쉬웠을 수도 있다.
+  let audioplyer: AudioPlayable
+  let audioRecoder: AudioRecordable
+  let pathFinder : PathFinder
+  let firebaseManager: FirebaseStoragemanager
+}
+```
+clean MVVM architecture를 공부하며, 배운 지식이 파편적으로나마 도움이 됨을 느꼈다.
