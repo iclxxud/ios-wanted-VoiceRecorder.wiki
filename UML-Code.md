@@ -1,3 +1,4 @@
+```
 @startuml
 ' STYLE START
 hide empty members
@@ -278,3 +279,4 @@ VoiceMemoRecordViewController <.. VoiceMemoRecordViewController21 : ext
 VoiceMemoRecordViewController <.. VoiceMemoRecordViewController22 : ext
 
 @enduml
+```
